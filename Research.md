@@ -1,16 +1,16 @@
 # What are their problems?
-* Too many log-ins
-* No True Portal
-* Poor visual design
+* Registration issue - better class search
+* Mail/inbox needs to be integrated into homepage
+* Calendar - integrated into homepage
 
 ## Define hierarchy of needs/wants?
   
 1. Registration
-2. Canvas
-3. Account
+2. Email
+3. Calendar
 
 ### What features solve these problems?
 
-* Registration with simplicity
-* Canvas email sucks
+* More information on homepage
+* Integrate mail and calendar into homepage
     
